@@ -1,0 +1,43 @@
+==============================
+        Git & GitHub
+==============================
+
+What is Git?
+------------
+Git is a tool used to track changes in your files and folders.
+It helps you manage your code and keep different versions of your project.
+
+With Git, you can:
+- Save your work step by step
+- Track changes in code
+- Go back to older versions if needed
+
+
+What is GitHub?
+---------------
+GitHub is a website/platform where you can store your Git projects online.
+
+With GitHub, you can:
+- Upload your projects
+- Share your code with others
+- Work together with team members
+
+
+Simple Analogy
+--------------
+Think of it like email:
+
+Git     = Writing and managing emails
+GitHub  = Gmail / Outlook (platform to store and share emails)
+
+
+In Short
+--------
+Git     -> Tool to track and manage code
+GitHub  -> Platform to store and share code online
+
+
+Note
+----
+Git works locally on your computer.
+GitHub works online on the internet.
